@@ -1,0 +1,91 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="IT103_Session02_Ex12" id="jl19ElHUhLsgqQIm_4p-">
+    <mxGraphModel dx="3121" dy="1597" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="LCfUKqk8kmtJZd9Nv7di-1" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=32;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#1E3A8A;fontStyle=1;fontSize=14;rounded=1;" value="DESIGN (Khung 375x812 — Cách A đã chọn + 4 điểm neo Z-Pattern ứng dụng cá nhân)" vertex="1">
+          <mxGeometry height="920" width="1740" x="290" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="LCfUKqk8kmtJZd9Nv7di-2" parent="LCfUKqk8kmtJZd9Nv7di-1" style="text;html=1;strokeColor=none;fillColor=none;align=left;fontStyle=1;fontSize=12;fontColor=#0F172A;" value="Khung 1: Chốt đặt xe Cách A (375x812px | Lưới 4 cột, lề 16, rãnh 16, cột 73.75px)" vertex="1">
+          <mxGeometry height="22" width="440" x="32" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="LCfUKqk8kmtJZd9Nv7di-3" parent="LCfUKqk8kmtJZd9Nv7di-1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#94A3B8;strokeWidth=2;arcSize=6;" value="" vertex="1">
+          <mxGeometry height="812" width="375" x="32" y="64" as="geometry" />
+        </mxCell>
+        <mxCell id="LCfUKqk8kmtJZd9Nv7di-4" parent="LCfUKqk8kmtJZd9Nv7di-1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#2563EB;opacity=10;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="812" width="73.75" x="48" y="64" as="geometry" />
+        </mxCell>
+        <mxCell id="LCfUKqk8kmtJZd9Nv7di-5" parent="LCfUKqk8kmtJZd9Nv7di-1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#2563EB;opacity=10;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="812" width="73.75" x="137.75" y="64" as="geometry" />
+        </mxCell>
+        <mxCell id="LCfUKqk8kmtJZd9Nv7di-6" parent="LCfUKqk8kmtJZd9Nv7di-1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#2563EB;opacity=10;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="812" width="73.75" x="227.5" y="64" as="geometry" />
+        </mxCell>
+        <mxCell id="LCfUKqk8kmtJZd9Nv7di-7" parent="LCfUKqk8kmtJZd9Nv7di-1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#2563EB;opacity=10;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="812" width="73.75" x="317.25" y="64" as="geometry" />
+        </mxCell>
+        <mxCell id="LCfUKqk8kmtJZd9Nv7di-8" parent="LCfUKqk8kmtJZd9Nv7di-1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;align=left;spacingLeft=12;fontSize=16;fontColor=#0F172A;" value="Lộ trình 15 km: 12 Bồ Đề -&gt; Cầu Chương Dương... (16px Reg)" vertex="1">
+          <mxGeometry height="64" width="343" x="48" y="88" as="geometry" />
+        </mxCell>
+        <mxCell id="LCfUKqk8kmtJZd9Nv7di-9" parent="LCfUKqk8kmtJZd9Nv7di-1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFEDD5;strokeColor=#EA580C;fontColor=#7C2D12;fontStyle=1;fontSize=12;" value="Giờ cao điểm x1.2" vertex="1">
+          <mxGeometry height="32" width="120" x="271" y="168" as="geometry" />
+        </mxCell>
+        <mxCell id="LCfUKqk8kmtJZd9Nv7di-10" parent="LCfUKqk8kmtJZd9Nv7di-1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;align=left;spacingLeft=12;fontSize=14;fontColor=#0F172A;" value="Tài xế: Nguyễn Văn Bình · Biển 30A-456.78 (16px)&#xa;12.000 + 13 x 4.500 = 70.500đ x 1,2 = 84.600đ" vertex="1">
+          <mxGeometry height="96" width="343" x="48" y="224" as="geometry" />
+        </mxCell>
+        <mxCell id="LCfUKqk8kmtJZd9Nv7di-11" parent="LCfUKqk8kmtJZd9Nv7di-1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#94A3B8;strokeWidth=1.5;arcSize=8;" value="" vertex="1">
+          <mxGeometry height="104" width="375" x="32" y="772" as="geometry" />
+        </mxCell>
+        <mxCell id="LCfUKqk8kmtJZd9Nv7di-12" parent="LCfUKqk8kmtJZd9Nv7di-1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontStyle=1;fontSize=32;fontColor=#0F172A;" value="Tổng tiền&#xa;84.600đ" vertex="1">
+          <mxGeometry height="80" width="163.5" x="48" y="784" as="geometry" />
+        </mxCell>
+        <mxCell id="LCfUKqk8kmtJZd9Nv7di-13" parent="LCfUKqk8kmtJZd9Nv7di-1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#2563EB;strokeColor=#1D4ED8;fontColor=#FFFFFF;fontStyle=1;fontSize=15;" value="Xác nhận đặt xe" vertex="1">
+          <mxGeometry height="56" width="163.5" x="227.5" y="796" as="geometry" />
+        </mxCell>
+        <mxCell id="LCfUKqk8kmtJZd9Nv7di-14" parent="LCfUKqk8kmtJZd9Nv7di-1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#94A3B8;align=left;verticalAlign=top;fontSize=10;fontColor=#0F172A;spacing=6;" value="Ghi chú thông số Khung 1 (Cách A):&#xa;• Khung 375x812px | Lề 16px, rãnh 16px, 4 cột x 73.75px&#xa;• Ô tổng tiền (cột 1-2): rộng 163.5px, x=16px (nội khung x=48px), chữ 32px Bold&#xa;• Nút Xác nhận đặt xe (cột 3-4): cao 56px (&gt;=48px), rộng 163.5px, bắt đầu x=195.5px (nội khung x=227.5px)&#xa;• Lộ trình &amp; tài xế 16px | Huy hiệu 12px | Font Sans-serif, lh 1.35, Hex #2563EB / #0F172A / #FFFFFF" vertex="1">
+          <mxGeometry height="220" width="380" x="464" y="64" as="geometry" />
+        </mxCell>
+        <mxCell id="LCfUKqk8kmtJZd9Nv7di-15" parent="LCfUKqk8kmtJZd9Nv7di-1" style="text;html=1;strokeColor=none;fillColor=none;align=left;fontStyle=1;fontSize=12;fontColor=#0F172A;" value="Khung 2: Ứng dụng cá nhân — Chốt xuất kho (375x812px, 4 điểm neo Z)" vertex="1">
+          <mxGeometry height="22" width="440" x="880" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="LCfUKqk8kmtJZd9Nv7di-16" parent="LCfUKqk8kmtJZd9Nv7di-1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#94A3B8;strokeWidth=2;arcSize=6;" value="" vertex="1">
+          <mxGeometry height="812" width="375" x="880" y="64" as="geometry" />
+        </mxCell>
+        <mxCell id="LCfUKqk8kmtJZd9Nv7di-17" parent="LCfUKqk8kmtJZd9Nv7di-1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;align=left;spacingLeft=12;fontSize=15;fontColor=#0F172A;" value="(1) Trên-trái: Kho Ca Sáng&#xa;Phiếu xuất #XK-204" vertex="1">
+          <mxGeometry height="64" width="180" x="896" y="88" as="geometry" />
+        </mxCell>
+        <mxCell id="LCfUKqk8kmtJZd9Nv7di-18" parent="LCfUKqk8kmtJZd9Nv7di-1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEF3C7;strokeColor=#D97706;fontColor=#78350F;fontStyle=1;fontSize=12;" value="(2) Trên-phải&#xa;Ưu tiên cao" vertex="1">
+          <mxGeometry height="40" width="90" x="1149" y="88" as="geometry" />
+        </mxCell>
+        <mxCell id="LCfUKqk8kmtJZd9Nv7di-19" parent="LCfUKqk8kmtJZd9Nv7di-1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;align=left;spacingLeft=12;fontSize=14;fontColor=#0F172A;" value="Mặt hàng: 24 hộp linh kiện · Đơn giá 15.000đ&#xa;Ghi chú: Kiểm đủ số lượng trước khi xuất" vertex="1">
+          <mxGeometry height="96" width="343" x="896" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="LCfUKqk8kmtJZd9Nv7di-20" parent="LCfUKqk8kmtJZd9Nv7di-1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#94A3B8;strokeWidth=1.5;arcSize=8;" value="" vertex="1">
+          <mxGeometry height="104" width="375" x="880" y="772" as="geometry" />
+        </mxCell>
+        <mxCell id="LCfUKqk8kmtJZd9Nv7di-21" parent="LCfUKqk8kmtJZd9Nv7di-1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontStyle=1;fontSize=28;fontColor=#0F172A;" value="(3) Dưới-trái&#xa;360.000đ" vertex="1">
+          <mxGeometry height="80" width="163.5" x="896" y="784" as="geometry" />
+        </mxCell>
+        <mxCell id="LCfUKqk8kmtJZd9Nv7di-22" parent="LCfUKqk8kmtJZd9Nv7di-1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#0F766E;strokeColor=#115E59;fontColor=#FFFFFF;fontStyle=1;fontSize=15;" value="(4) Dưới-phải&#xa;Chốt xuất kho" vertex="1">
+          <mxGeometry height="56" width="163.5" x="1075.5" y="796" as="geometry" />
+        </mxCell>
+        <mxCell id="LCfUKqk8kmtJZd9Nv7di-23" parent="LCfUKqk8kmtJZd9Nv7di-1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#94A3B8;align=left;verticalAlign=top;fontSize=10;fontColor=#0F172A;spacing=6;" value="4 điểm neo Z-Pattern (Ứng dụng quản lý kho cá nhân):&#xa;• (1) Trên-trái: Tên ca làm &amp; mã phiếu xuất #XK-204&#xa;• (2) Trên-phải: Nhãn trạng thái Ưu tiên cao (12px)&#xa;• (3) Dưới-trái: Tổng giá trị xuất kho 360.000đ (nổi bật)&#xa;• (4) Dưới-phải: Nút Chốt xuất kho (cao 56px &gt;= 48px)&#xa;• Font Sans-serif, cỡ 12-28px, lh 1.35, không logo/ảnh bản quyền" vertex="1">
+          <mxGeometry height="220" width="420" x="1280" y="64" as="geometry" />
+        </mxCell>
+        <mxCell id="LCfUKqk8kmtJZd9Nv7di-24" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=32;fillColor=#F0FDF4;strokeColor=#16A34A;fontColor=#14532D;fontStyle=1;fontSize=14;rounded=1;" value="REPORT (Bước 1, Bước 2, Bước 4)" vertex="1">
+          <mxGeometry height="560" width="1740" x="290" y="1168" as="geometry" />
+        </mxCell>
+        <mxCell id="LCfUKqk8kmtJZd9Nv7di-25" parent="LCfUKqk8kmtJZd9Nv7di-24" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#86EFAC;align=left;verticalAlign=top;fontSize=11;fontColor=#0F172A;spacing=10;" value="Bước 1 — Trả lời 3 câu hỏi:&#xa;• Câu 1 (Sticky Bottom Bar &amp; Thumb Zone): Cầm 1 tay khiến ngón cái quét thoải mái nhất ở nửa dưới màn hình (Thumb Zone). Thanh cố định ở đáy giữ nút thao tác chính luôn trong tầm với ngón cái, ổn định vị trí khi cuộn và tránh che mất nội dung/nút bấm ở giữa màn hình.&#xa;• Câu 2 (Cách A — Độ rộng ô tổng tiền &amp; tọa độ x của nút):&#xa;  - Độ rộng 1 cột = (375 - 2x16 - 3x16) / 4 = (375 - 32 - 48) / 4 = 295 / 4 = 73.75 px.&#xa;  - Ô tổng tiền (cột 1 và 2): 73.75 x 2 + 16 = 163.5 px.&#xa;  - Nút Xác nhận đặt xe bắt đầu từ x = 16 (lề trái) + 73.75 (cột 1) + 16 (rãnh 1) + 73.75 (cột 2) + 16 (rãnh 2) = 195.5 px.&#xa;• Câu 3 (Z-Pattern): Trật tự Z là (1) trên-trái, (2) trên-phải, (3) dưới-trái, (4) dưới-phải. Tổng tiền của cách A nằm ở dưới-trái nên là điểm neo thứ 3. Phép tính: 12.000 + 13 x 4.500 = 70.500đ; 70.500 x 1,2 = 84.600đ." vertex="1">
+          <mxGeometry height="270" width="840" x="32" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="LCfUKqk8kmtJZd9Nv7di-26" parent="LCfUKqk8kmtJZd9Nv7di-24" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#86EFAC;align=left;verticalAlign=top;fontSize=11;fontColor=#0F172A;spacing=10;" value="Bước 2 — Chọn cách nào &amp; vì sao (đúng 3 câu):&#xa;Mình chọn Cách A vì đặt tổng tiền 84.600đ ở dưới-trái và nút Xác nhận đặt xe ở dưới-phải giúp mắt quét theo Z-Pattern tự nhiên từ giá tiền sang nút bấm ngay trong vùng thuận tay của ngón cái. Cách B đẩy nút xuống đáy nhưng tách xa tổng tiền ở đầu màn hình, còn cách C đặt ở giữa màn hình kém thuận tay và dễ vướng nội dung khi cuộn. Bằng chứng số đo ở Bước 1 là ô tổng tiền 2 cột rộng 163.5 px và nút bắt đầu tại x = 195.5 px nằm gọn ở nửa dưới khung 375 x 812 px." vertex="1">
+          <mxGeometry height="190" width="840" x="32" y="336" as="geometry" />
+        </mxCell>
+        <mxCell id="LCfUKqk8kmtJZd9Nv7di-27" parent="LCfUKqk8kmtJZd9Nv7di-24" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#86EFAC;align=left;verticalAlign=top;fontSize=11;fontColor=#0F172A;spacing=10;" value="Bước 4 — Mình đã áp dụng ở đâu (2 dòng):&lt;br&gt;1. Mình đã áp dụng cách bố trí 4 điểm neo Z-Pattern và thanh chốt ở đáy cho màn hình chốt xuất kho trên ứng dụng quản lý kho cá nhân (khung 375 x 812 px).&lt;br&gt;2. Mình đã đặt tổng giá trị 360.000đ ở góc dưới-trái và nút Chốt xuất kho (cao 56 px) ở góc dưới-phải để thao tác nhanh bằng một tay.&lt;br&gt;&lt;div&gt;&lt;br/&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="476" width="820" x="892" y="50" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
